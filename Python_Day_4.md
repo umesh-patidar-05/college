@@ -1,3 +1,43 @@
+
+
+
+### Common Function Terminology (Single Code Example)
+
+- **Called Function (Callee):** The function that is defined and executed when invoked (`calculate_total`).
+- **Calling Function (Caller):** The function (or main script block) that invokes/calls another function (`generate_bill`).
+- **Formal Parameters:** The placeholder variable names listed inside the parentheses of the **function definition** (`price, tax`).
+- **Actual Parameters (Arguments):** The real values passed inside the parentheses during the **function call** (`500, 50`).
+
+```python
+# 1. CALLED FUNCTION (Callee)
+# 'price' and 'tax' are FORMAL PARAMETERS (placeholders receiving values)
+def calculate_total(price, tax):
+    total = price + tax
+    return total
+
+
+# 2. CALLING FUNCTION (Caller)
+def generate_bill():
+    item_price = 500
+    gst_tax = 50
+
+    # Calling 'calculate_total' from inside 'generate_bill'
+    # 'item_price' and 'gst_tax' are ACTUAL PARAMETERS (real values passed)
+    final_amount = calculate_total(item_price, gst_tax)
+    print("Final Bill Amount:", final_amount)
+
+
+# Main script calling 'generate_bill'
+generate_bill()
+
+```
+
+
+
+
+
+---
+
 # 🐍 Python Day 4: Functions, Functional Programming & Modules (2-Hour Session)
 
 > **⏱️ 120-Minute Session Roadmap**
