@@ -1,0 +1,448 @@
+Computer Graphics: Important Questions & Answers
+Bilingual Study Guide (English & हिंदी) | Questions 1 to 27
+
+1. Name the two types of Flat Panel Display Technology.
+English Answer
+There are two main types of flat panel display technology:
+
+Emissive Display: It produces its own light. Examples: LED, OLED and Plasma.
+Non-Emissive Display: It does not produce its own light. It uses an external light source. Example: LCD.
+हिंदी में
+फ्लैट पैनल डिस्प्ले टेक्नोलॉजी दो प्रकार की होती है:
+
+Emissive Display: यह खुद रोशनी उत्पन्न करती है। जैसे LED, OLED और Plasma।
+Non-Emissive Display: इसमें खुद रोशनी उत्पन्न नहीं होती, बल्कि बाहरी रोशनी का उपयोग होता है। जैसे LCD।
+2. What is symmetry in a circle? How does symmetry save calculation time?
+English Answer
+Symmetry means that a circle has equal parts around its centre. A circle has eight-way symmetry.
+
+If we calculate the points of one-eighth part of a circle, the remaining seven parts can be generated using symmetry.
+
+This saves calculation time and makes circle drawing faster.
+
+हिंदी में
+सममिति (Symmetry) का अर्थ है कि वृत्त के अलग-अलग भाग एक-दूसरे के समान होते हैं।
+
+एक वृत्त में 8-way symmetry होती है। यदि हम वृत्त के केवल 1/8 भाग के बिंदु निकाल लें, तो बाकी 7 भाग उन्हीं बिंदुओं को प्रतिबिंबित करके बना सकते हैं।
+
+इससे गणना का समय बचता है।
+
+3. What is Composite Transformation?
+English Answer
+Composite transformation means combining two or more transformations into a single transformation.
+
+Examples:
+
+Translation
+Rotation
+Scaling
+Reflection
+It is performed using matrix multiplication.
+
+Computer Graphics Study Guide (English & हिंदी)
+Page 1 of 11
+हिंदी में
+जब दो या दो से अधिक Transformation को मिलाकर एक Transformation बनाया जाता है, तो उसे Composite Transformation कहते हैं।
+
+उदाहरण: किसी वस्तु को पहले बड़ा करना, फिर घुमाना और उसके बाद दूसरी जगह ले जाना।
+
+4. What is 3D Computer Graphics?
+English Answer
+3D Computer Graphics is the process of creating three-dimensional objects using a computer.
+
+It uses three coordinates: X, Y and Z.
+
+Examples: 3D games, movies, animation and architectural design.
+
+हिंदी में
+3D Computer Graphics में कंप्यूटर की मदद से तीन आयाम वाली वस्तुएँ बनाई जाती हैं।
+
+इसमें तीन अक्ष होते हैं:
+
+X = लंबाई
+Y = चौड़ाई
+Z = गहराई
+उदाहरण: 3D गेम, फिल्म और एनिमेशन।
+
+5. What are 2D and 3D Object Models?
+English Answer
+2D Object Model: A two-dimensional object has only two dimensions: length and width. Example: Circle, square and rectangle.
+
+3D Object Model: A three-dimensional object has three dimensions: length, width and height. Example: Cube, sphere and cylinder.
+
+हिंदी में
+2D Object Model: इसमें दो आयाम होते हैं – लंबाई और चौड़ाई। जैसे वृत्त, वर्ग और आयत।
+
+3D Object Model: इसमें तीन आयाम होते हैं – लंबाई, चौड़ाई और ऊँचाई। जैसे घन, गोला और बेलन।
+
+6. What is a Line Clipping Algorithm?
+English Answer
+Line clipping is the process of removing the part of a line that lies outside the viewing window.
+
+Important line clipping algorithms are:
+
+Cohen-Sutherland Algorithm
+Liang-Barsky Algorithm
+Cyrus-Beck Algorithm
+Computer Graphics Study Guide (English & हिंदी)
+Page 2 of 11
+हिंदी में
+Line Clipping एक ऐसी प्रक्रिया है जिसमें किसी लाइन के उस हिस्से को हटा दिया जाता है जो स्क्रीन की निर्धारित सीमा के बाहर होता है।
+
+मुख्य Algorithms:
+
+Cohen-Sutherland
+Liang-Barsky
+Cyrus-Beck
+7. What is Frame Buffer?
+English Answer
+A frame buffer is a memory area that stores the colour and intensity information of every pixel displayed on the screen.
+
+It helps the computer display images on the monitor.
+
+हिंदी में
+Frame Buffer कंप्यूटर की मेमोरी का एक हिस्सा होता है, जिसमें स्क्रीन के प्रत्येक Pixel का रंग और उसकी चमक की जानकारी सेव रहती है।
+
+इसकी मदद से मॉनिटर पर चित्र दिखाई देते हैं।
+
+8. What are Raster and Vector Graphics?
+English Answer
+Raster Graphics: Raster graphics are made up of small pixels. Examples: JPG, PNG and BMP.
+
+Vector Graphics: Vector graphics are made up of mathematical lines, curves and shapes. Examples: SVG and AI.
+
+हिंदी में
+Raster Graphics: यह छोटे-छोटे Pixels से मिलकर बनती हैं। जैसे JPG और PNG फोटो। ज्यादा Zoom करने पर इनकी क्वालिटी खराब हो सकती है।
+
+Vector Graphics: यह गणितीय रेखाओं और आकृतियों से बनती हैं। इन्हें बड़ा या छोटा करने पर सामान्यतः क्वालिटी खराब नहीं होती।
+
+9. How do we generate a circle using the Trigonometric Method?
+English Answer
+A circle can be generated using trigonometric equations. The formulas are:
+
+x = xc + r cos θ
+y = yc + r sin θ
+Where:
+
+Computer Graphics Study Guide (English & हिंदी)
+Page 3 of 11
+(xc, yc) = Centre of circle
+r = Radius
+θ = Angle
+By changing the angle, we get different points of the circle.
+
+हिंदी में
+Trigonometric Method में Sin और Cos की सहायता से वृत्त के बिंदु निकाले जाते हैं।
+
+यहाँ r वृत्त की त्रिज्या और (xc, yc) उसका केंद्र होता है। कोण बदलने पर वृत्त के अलग-अलग बिंदु मिलते हैं।
+
+10. Explain 2D Transformation, Reflection and Shearing Transformation.
+English Answer
+2D Transformation is the process of changing the position, size or direction of a two-dimensional object.
+
+Main types:
+
+Translation: Moving an object from one position to another.
+Rotation: Rotating an object around a fixed point.
+Scaling: Increasing or decreasing the size.
+Reflection: Creating a mirror image.
+Shearing: Slanting the shape of an object.
+हिंदी में
+2D Transformation का अर्थ है किसी 2D वस्तु की स्थिति, आकार या दिशा बदलना।
+
+Translation – वस्तु को एक जगह से दूसरी जगह ले जाना।
+Rotation – वस्तु को घुमाना।
+Scaling – वस्तु का आकार छोटा या बड़ा करना।
+Reflection – वस्तु का दर्पण प्रतिबिंब बनाना।
+Shearing – वस्तु को तिरछा करना।
+11. What is Text Clipping? Explain its types.
+English Answer
+Text clipping is the process of displaying only the text that lies inside a specified viewing area.
+
+There are three main types:
+
+Character Clipping: Each character is checked separately.
+String Clipping: The complete string is checked and displayed if it lies inside the clipping area.
+Bit Block Clipping: Text is treated as a rectangular block of pixels and clipped according to the clipping boundary.
+हिंदी में
+Text Clipping का अर्थ है किसी निर्धारित स्क्रीन क्षेत्र के अंदर आने वाले Text को ही दिखाना।
+
+Computer Graphics Study Guide (English & हिंदी)
+Page 4 of 11
+इसके तीन प्रकार हैं:
+
+Character Clipping: प्रत्येक अक्षर को अलग-अलग चेक किया जाता है।
+String Clipping: पूरे शब्द या वाक्य को एक साथ चेक किया जाता है।
+Bit Block Clipping: Text को Pixels के एक आयताकार Block के रूप में माना जाता है।
+12. Explain the Core Concept of 3D Transformation.
+English Answer
+3D Transformation is the process of changing the position, size or orientation of a three-dimensional object.
+
+It uses three coordinates: X, Y and Z.
+
+Main types:
+
+Translation
+Rotation
+Scaling
+Reflection
+Shearing
+हिंदी में
+3D Transformation में किसी तीन आयामी वस्तु की स्थिति, आकार या दिशा बदली जाती है।
+
+इसमें X, Y और Z तीन अक्षों का उपयोग होता है।
+
+उदाहरण: 3D मॉडल को घुमाना, बड़ा करना या एक स्थान से दूसरे स्थान पर ले जाना।
+
+13. Difference Between 3D Translation and 3D Rotation.
+English Comparison
+3D Translation	3D Rotation
+It moves an object.	It rotates an object.
+Position changes.	Orientation changes.
+Uses Tx, Ty, Tz.	Uses rotation angles.
+Shape remains same.	Shape remains same.
+हिंदी में
+3D Translation	3D Rotation
+वस्तु को एक जगह से दूसरी जगह ले जाता है।	वस्तु को घुमाता है।
+वस्तु की स्थिति बदलती है।	वस्तु की दिशा बदलती है।
+Computer Graphics Study Guide (English & हिंदी)
+Page 5 of 11
+3D Translation	3D Rotation
+इसमें Tx, Ty, Tz का उपयोग होता है।	इसमें घुमाने के कोण का उपयोग होता है।
+14. What is Rotation Transformation?
+English Answer
+Rotation transformation is the process of rotating an object around a fixed point or axis by a given angle.
+
+For 2D rotation:
+
+x′ = x cos θ − y sin θ
+y′ = x sin θ + y cos θ
+हिंदी में
+Rotation Transformation में किसी वस्तु को एक निश्चित बिंदु या अक्ष के चारों ओर एक निश्चित कोण से घुमाया जाता है।
+
+उदाहरण: किसी त्रिभुज को 90° घुमाना।
+
+Shows a triangle and its rotated image on a coordinate plane as the angle changes about the fixed center O. The circular guide and matching radii show that the tracked point stays the same distance from O, with positive angles turning counterclockwise and negative angles turning clockwise.
+
+प्रारंभिक मान: angleDeg 90
+
+15. What is Keyframing in Computer Animation?
+English Answer
+Keyframing is a technique used in computer animation.
+
+The animator creates important frames called keyframes. The computer automatically generates the frames between them. This process is called Tweening or In-betweening.
+
+हिंदी में
+Keyframing एक Animation Technique है।
+
+इसमें Animator कुछ मुख्य Frames बनाता है। कंप्यूटर उन Frames के बीच के बाकी Frames अपने आप बनाता है। इस प्रक्रिया को Tweening कहते हैं।
+
+16. What is Interactive or Basic Computer Graphics?
+English Answer
+Interactive Computer Graphics allows users to interact with images or objects displayed on the screen.
+
+Users can control objects using a mouse, keyboard or touchscreen.
+
+Examples: Computer games, CAD software and drawing applications.
+
+Computer Graphics Study Guide (English & हिंदी)
+Page 6 of 11
+हिंदी में
+Interactive Computer Graphics में उपयोगकर्ता स्क्रीन पर दिखाई देने वाली वस्तुओं के साथ काम कर सकता है।
+
+उपयोगकर्ता Mouse, Keyboard या Touchscreen से वस्तुओं को नियंत्रित कर सकता है।
+
+उदाहरण: कंप्यूटर गेम और Drawing Software।
+
+17. Explain Circle Using Cartesian and Polar Coordinates.
+English Answer
+Cartesian Coordinates: A point is represented by (x, y).
+
+Circle equation:
+
+(x − a)2 + (y − b)2 = r2
+Polar Coordinates: A point is represented by (r, θ), where r is the distance from the origin and θ is the angle.
+
+Conversion formulas:
+
+x = r cos θ
+y = r sin θ
+हिंदी में
+Cartesian Coordinates: इसमें किसी बिंदु को (x, y) के रूप में दिखाया जाता है।
+
+Polar Coordinates: इसमें किसी बिंदु को (r, θ) के रूप में दिखाया जाता है। यहाँ r दूरी और θ कोण होता है।
+
+Polar Coordinates को Cartesian में बदलने के लिए Sin और Cos का उपयोग किया जाता है।
+
+18. Define Basic 2D Transformation. Explain Scaling and Rotation.
+English Answer
+2D Transformation changes the position, size or direction of a 2D object.
+
+Scaling: Scaling changes the size of an object.
+
+x′ = Sx x,    y′ = Sy y
+Rotation: Rotation turns an object around a fixed point.
+
+x′ = x cos θ − y sin θ
+y′ = x sin θ + y cos θ
+हिंदी में
+2D Transformation में किसी वस्तु की स्थिति, आकार और दिशा बदली जाती है।
+
+Scaling: इसमें वस्तु को बड़ा या छोटा किया जाता है।
+
+Rotation: इसमें वस्तु को एक निश्चित कोण से घुमाया जाता है।
+
+Computer Graphics Study Guide (English & हिंदी)
+Page 7 of 11
+19. Difference Between Line Clipping and Point Clipping.
+English Comparison
+Line Clipping	Point Clipping
+It checks a line.	It checks a point.
+Removes the outside part of a line.	Removes points outside the viewing area.
+Uses line clipping algorithms.	Uses boundary checking.
+हिंदी में
+Line Clipping: इसमें यह चेक किया जाता है कि लाइन का कौन-सा हिस्सा स्क्रीन के अंदर है और कौन-सा बाहर।
+Point Clipping: इसमें यह चेक किया जाता है कि कोई बिंदु निर्धारित सीमा के अंदर है या बाहर।
+20. What are the Four Major Areas of Animation?
+English Answer
+Four commonly used animation areas or techniques are:
+
+Traditional Animation: Drawing each frame by hand.
+2D Animation: Creating movement using two-dimensional images.
+3D Animation: Creating movement using three-dimensional models.
+Stop-Motion Animation: Creating movement by photographing objects in small steps.
+हिंदी में
+Animation के चार सामान्य प्रकार हैं:
+
+Traditional Animation – हाथ से प्रत्येक Frame बनाना।
+2D Animation – दो आयामों वाली वस्तुओं को Animate करना।
+3D Animation – तीन आयामों वाली वस्तुओं को Animate करना।
+Stop-Motion Animation – वस्तुओं की तस्वीरें अलग-अलग स्थितियों में लेकर गति दिखाना।
+21. What are Zooming, Panning and 2D Viewing?
+English Answer
+Zooming: Zooming means increasing or decreasing the view size of an object.
+
+Panning: Panning means moving the viewing area from one place to another.
+
+2D Viewing: It is the process of displaying a selected part of a 2D scene on the screen.
+
+हिंदी में
+Zooming: किसी वस्तु को बड़ा या छोटा करके देखना।
+Panning: स्क्रीन पर देखने वाले क्षेत्र को एक स्थान से दूसरे स्थान पर ले जाना।
+2D Viewing: 2D चित्र के चुने हुए भाग को स्क्रीन पर दिखाना।
+Computer Graphics Study Guide (English & हिंदी)
+Page 8 of 11
+22. Explain Scan-Line Polygon Algorithm.
+English Answer
+The Scan-Line Polygon Algorithm is used to fill the inside area of a polygon with colour.
+
+Steps:
+
+Draw the polygon.
+Scan the polygon using horizontal lines.
+Find the intersection points.
+Fill the pixels between pairs of intersection points.
+Repeat until the polygon is completely filled.
+हिंदी में
+Scan-Line Polygon Algorithm का उपयोग Polygon के अंदर रंग भरने के लिए किया जाता है।
+
+इसमें Horizontal Lines की मदद से Polygon को स्कैन किया जाता है। जहाँ लाइन Polygon की सीमा को काटती है, उन Intersection Points के बीच रंग भर दिया जाता है।
+
+23. How does a system decide which interior pixels need to be coloured?
+English Answer
+The system uses polygon filling algorithms to decide which pixels are inside a polygon.
+
+Common methods are:
+
+Scan-Line Fill
+Boundary-Fill Algorithm
+Flood-Fill Algorithm
+These algorithms identify the interior pixels and fill them with the selected colour.
+
+हिंदी में
+कंप्यूटर यह पता लगाने के लिए Filling Algorithms का उपयोग करता है कि कौन-से Pixels Polygon के अंदर हैं।
+
+मुख्य तरीके:
+
+Scan-Line Fill
+Boundary-Fill
+Flood-Fill
+इनकी मदद से अंदर के Pixels में चुना हुआ रंग भरा जाता है।
+
+24. What is Homogeneous Coordinate? Why is it essential for combining 2D Transformations?
+English Answer
+Homogeneous coordinates are a mathematical system used in computer graphics to represent 2D points using three values (x, y, w).
+
+A normal 2D point (x, y) is represented as (x, y, 1).
+
+Computer Graphics Study Guide (English & हिंदी)
+Page 9 of 11
+They are important because they allow translation, rotation, scaling and other transformations to be combined using matrix multiplication.
+
+हिंदी में
+Homogeneous Coordinates में 2D बिंदु को तीन मानों (x, y, w) से दर्शाया जाता है।
+
+सामान्य 2D बिंदु (x, y) को (x, y, 1) के रूप में लिखा जाता है।
+
+इसका मुख्य लाभ यह है कि Translation, Rotation और Scaling जैसी Transformations को Matrix Multiplication की मदद से आसानी से जोड़ा जा सकता है।
+
+25. Define Shading. Explain the Concept of Intensity Shading.
+English Answer
+Shading is the process of adding light and darkness to a 3D object to make it look realistic.
+
+Intensity shading determines the brightness of different parts of an object according to light, surface direction and material.
+
+Three common shading techniques are:
+
+Flat Shading
+Gouraud Shading
+Phong Shading
+हिंदी में
+Shading एक ऐसी प्रक्रिया है जिसमें 3D वस्तु पर प्रकाश और अंधेरे का प्रभाव दिखाया जाता है, जिससे वस्तु असली जैसी दिखाई देती है।
+
+Intensity Shading में वस्तु के अलग-अलग हिस्सों की चमक (Brightness) निर्धारित की जाती है।
+
+इसके तीन सामान्य प्रकार हैं:
+
+Flat Shading – पूरे Polygon में एक समान रंग।
+Gouraud Shading – कोनों की Intensity निकालकर बीच में रंगों का मिश्रण।
+Phong Shading – सतह पर अलग-अलग स्थानों पर प्रकाश की गणना।
+26. What is the Purpose of Hidden Surface Algorithm?
+English Answer
+The purpose of a Hidden Surface Algorithm is to identify and remove the surfaces of 3D objects that are not visible to the viewer.
+
+It helps display only the visible surfaces and makes 3D images more realistic.
+
+Examples:
+
+Z-Buffer Algorithm
+Painter's Algorithm
+Scan-Line Algorithm
+Computer Graphics Study Guide (English & हिंदी)
+Page 10 of 11
+हिंदी में
+Hidden Surface Algorithm का मुख्य उद्देश्य 3D वस्तुओं की उन सतहों को छिपाना है जो देखने वाले व्यक्ति को दिखाई नहीं देतीं।
+
+इससे केवल दिखाई देने वाली सतहें स्क्रीन पर दिखाई देती हैं और 3D चित्र अधिक वास्तविक लगता है।
+
+27. Explain how the Back-Face Culling Technique works to discard invisible surfaces.
+English Answer
+Back-Face Culling is a technique used in 3D graphics to remove the polygon surfaces that face away from the viewer.
+
+Working:
+
+The computer checks the direction of each polygon's surface normal.
+It compares the normal direction with the viewing direction.
+If the polygon faces away from the viewer, it is discarded.
+Only front-facing polygons are rendered.
+हिंदी में
+Back-Face Culling एक ऐसी तकनीक है जिसका उपयोग 3D Graphics में पीछे की ओर वाली सतहों को हटाने के लिए किया जाता है।
+
+कार्य करने का तरीका:
+
+कंप्यूटर प्रत्येक Polygon की दिशा चेक करता है।
+वह देखता है कि सतह दर्शक की तरफ है या दूसरी तरफ।
+जो सतह दर्शक से विपरीत दिशा में होती है, उसे हटा दिया जाता है।
+केवल सामने वाली सतह दिखाई जाती है।
+Computer Graphics Study Guide (English & हिंदी)
+Page 11 of 11
