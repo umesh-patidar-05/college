@@ -217,4 +217,5 @@
        * If $\vec{V}_{sight} \cdot \vec{N} > 0$ (angle between them is $< 90^\circ$), the surface faces **away** from the viewer $\rightarrow$ **Discard (Cull) it**.
        * If $\vec{V}_{sight} \cdot \vec{N} \le 0$, the surface faces **toward** the viewer $\rightarrow$ **Keep and render it**.
   * **Advantage:** Immediately eliminates roughly **50% of all polygons** in closed 3D objects with a single dot-product check.
-- bye bye
+- bye bye 
+---
