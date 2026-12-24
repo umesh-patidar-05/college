@@ -219,3 +219,4 @@
   * **Advantage:** Immediately eliminates roughly **50% of all polygons** in closed 3D objects with a single dot-product check.
 - bye bye 
 ---
+done 
